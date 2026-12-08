@@ -52,12 +52,12 @@
     "pretty-hrtime": "^1.0.3",
     "replace-homedir": "^2.0.0",
     "v8flags": "^4.0.1",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.7",
-    "@sequencemedia/eslint-config-standard": "0.4.10",
+    "@sequencemedia/eslint-config-standard": "0.4.11",
     "chai": "^6.3.0",
     "eslint": "10.16.0",
     "globals": "^17.15.0",
